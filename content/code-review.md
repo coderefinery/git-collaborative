@@ -12,7 +12,8 @@ improve the code quality but also to **learn from each other**.
 
 :::{prereq} Exercise preparation
 We can continue in the same exercise repository which we have used in the
-previous episode.
+previous episode. Double-check that your browser URL points to that exercise
+repository and does **not** contain `template`.
 :::
 
 :::{exercise} Exercise: Practicing code review (25 min)
@@ -64,14 +65,14 @@ Either in the comment field of the pull request:
 :::{figure} img/code-review/comment.png
 :width: 60%
 :class: with-border
-:alt: Screenshot of a pull request comment field
+:alt: GitHub pull request conversation view with an arrow pointing to the Add a comment text box below the merge section.
 ::::
 
 Or by using the "Review changes":
 :::{figure} img/code-review/files-changed.png
 :width: 100%
 :class: with-border
-:alt: Screenshot of a pull request navigating to the "Review changes" tab
+:alt: GitHub pull request view for vanilla ice cream recipe (pull request 3) with arrows pointing to the Files changed tab and the Review changes button at the top right of the diff.
 ::::
 
 And always please be kind and constructive in your comments. Remember that the
@@ -88,7 +89,7 @@ clicking on the plus sign next to the line number in the "Files changed" tab:
 :::{figure} img/code-review/leave-comment.png
 :width: 100%
 :class: with-border
-:alt: Screenshot of leaving a comment to a line in a pull request
+:alt: GitHub Files changed diff for desserts/icecream.md showing an inline comment box opened under line 1 with an arrow pointing to the line's plus icon.
 ::::
 
 Here you can comment on specific lines or even line ranges.
@@ -99,14 +100,14 @@ case a typo) and then click on the "Add single comment" button:
 :::{figure} img/code-review/add-suggestion.png
 :width: 60%
 :class: with-border
-:alt: Sequence of clicks to add a suggestion to a line in a pull request
+:alt: Inline pull request comment editor showing three steps marked by arrows: clicking the Insert a suggestion toolbar icon, editing the typo inside the suggestion block, and clicking Add single comment.
 ::::
 
 The result is this and the submitter can accept the change with a single click:
 :::{figure} img/code-review/commit-suggestion.png
 :width: 60%
 :class: with-border
-:alt: Screenshot of a pull request with a suggested change
+:alt: Pull request review thread displaying a suggested change replacing iscream with ice cream in desserts/icecream.md, with an arrow pointing to the Commit suggestion button.
 ::::
 
 After accepting with "Commit suggestion", the improvement gets added to the
