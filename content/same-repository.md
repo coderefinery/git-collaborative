@@ -35,7 +35,7 @@ contribute.
     from the template <https://github.com/coderefinery/recipe-book-template>
     (There is no need to tick *"Include all branches"* for this exercise):
     :::{figure} img/centralized/generate_repo.png
-    :alt: Screenshot of generating the exercise repository
+    :alt: GitHub page for the public template repository recipe-book-template with an arrow pointing to the Use this template button in the top-right corner.
     :width: 100%
     :::
   - Then **everyone in your group** needs their GitHub account to be added as collaborator to the exercise repository:
@@ -72,6 +72,16 @@ contribute.
   ::::
 :::::
 
+:::{warning} Check your repository URL before starting
+Before opening issues, creating branches, or submitting pull requests, check
+the repository URL in your browser address bar and verify that it does
+**not** contain `template` (for example, `coderefinery/recipe-book-template`
+is only the template used to generate exercise repositories — do not open
+issues or pull requests there). Make sure you are working in the exercise
+repository shared by your maintainer or one of the `cr-workshop-exercises`
+repositories listed above.
+:::
+
 - **Don't forget to accept the invitation**
   - Check <https://github.com/settings/organizations/>
   - Alternatively check the inbox for the email account you registered with
@@ -88,7 +98,7 @@ contribute.
     in. You can learn things from experts just by watching the
     activity that come through a popular project.
   :::{figure} img/centralized/unwatch.png
-  :alt: Unwatching a repository
+  :alt: GitHub repository page with the Watch dropdown menu open and arrows pointing to the Watch button and the checked Participating and @mentions notification option.
 
   Unwatch a repository by clicking "Watch" in the repository view,
   then "Participating and @mentions" - this way, you will get
@@ -115,8 +125,9 @@ contribute.
 - Learn about the value of draft pull requests.
 
 **Exercise tasks**:
-1. In the GitHub repository, open an issue where you describe the change you want to make. Note down the
-   issue number since you will need it later.
+1. In the exercise GitHub repository (verify that the repository URL does
+   **not** contain `template`), open an issue where you describe the change you
+   want to make. Note down the issue number since you will need it later.
 1. If you work locally and not on GitHub, you need to clone the repository to
    your computer before you can create a new branch (more details in "Solution
    and hints" below).
@@ -165,7 +176,7 @@ When you open an issue, note down the issue number (in this case it is `#2`):
 :::{figure} img/same-repository/issue-number.png
 :width: 60%
 :class: with-border
-:alt: Each issue gets a number
+:alt: GitHub Issues tab showing an open issue titled Idea for a new recipe with issue number 2 circled beside the title.
 :::
 
 You can reference this issue number in a commit message or in a pull request, like in this
@@ -203,7 +214,7 @@ the cloud icon in the bottom left corner of the window:
 :::{figure} img/same-repository/vscode-publish-branch.png
 :width: 60%
 :class: with-border
-:alt: Publishing a branch in VS Code
+:alt: VS Code status bar at the bottom left showing the active branch new-recipe with an arrow pointing to the cloud upload icon used to publish the branch.
 :::
 ::::
 
@@ -249,7 +260,7 @@ ADDRESS is the part that you copy from here:
 :::{figure} img/same-repository/clone-address.png
 :width: 60%
 :class: with-border
-:alt: Copying the clone address from GitHub
+:alt: GitHub Code dropdown menu opened to the Local SSH tab with arrows pointing to the Code button and the SSH repository address field git@github.com:bast/centralized-workflow-exercise.git.
 :::
 
 If the remote points to the wrong place, you can change it with:
@@ -294,7 +305,7 @@ Try to create a draft pull request:
 :::{figure} img/same-repository/draft-pr.png
 :width: 60%
 :class: with-border
-:alt: Creating a draft pull request
+:alt: GitHub pull request creation form with the Create pull request dropdown expanded and arrows pointing to the dropdown arrow and the Create draft pull request option.
 ::::
 
 Verify that the draft pull request cannot be merged until it is marked as ready
@@ -302,7 +313,7 @@ for review:
 :::{figure} img/same-repository/draft-pr-wip.png
 :width: 60%
 :class: with-border
-:alt: Draft pull request cannot be merged
+:alt: Open draft pull request on GitHub showing the status This pull request is still a work in progress, a disabled Merge pull request button, and a Ready for review button.
 ::::
 
 Draft pull requests can be useful for:
@@ -314,7 +325,7 @@ Draft pull requests can be useful for:
 
 ### What is a protected branch? And how to modify it?
 
-A protected branch on GitHub or GitLab is a branch that cannot (accidentally)
+A protected branch on GitHub or GitLab is a branch that cannot be (accidentally)
 deleted or force-pushed to. It is also possible to require that a branch cannot
 be directly pushed to or modified, but that changes must be submitted via a
 pull request.
@@ -323,7 +334,7 @@ To protect a branch in your own repository, go to "Settings" -> "Branches".
 
 
 
-### Summary
+## Summary
 
 - We used all the same pieces that we've learned previously.
 - But we successfully contributed to a **collaborative project**!

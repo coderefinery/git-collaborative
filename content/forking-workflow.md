@@ -35,7 +35,7 @@ accept modifications without having to grant write access to others.
   work with**:
   - Not recorded:
     <https://github.com/cr-workshop-exercises/forking-workflow-exercise> (this
-    will not be shown on stream or recorded in our videos, but is be public on
+    will not be shown on stream or recorded in our videos, but is public on
     the internet until it is deleted)
   - Recorded:
     <https://github.com/cr-workshop-exercises/forking-workflow-exercise-recorded>
@@ -49,9 +49,17 @@ accept modifications without having to grant write access to others.
   and then **clone your fork** to your computer (if you wish to work locally).
   ::::
 :::::
+
+:::{warning} Check your repository URL before forking or opening issues
+Verify that the upstream repository URL in your browser does **not** contain
+`template`. Do **not** fork `coderefinery/recipe-book-template` or open
+issues or pull requests there — it is only the template used to generate
+exercise repositories. Always fork and target the exercise repository shared
+by your maintainer or one of the `cr-workshop-exercises` repositories above.
+:::
 ::::::
 
-:::{exercise} Exercise: Collaborating within the same repository (25 min)
+:::{exercise} Exercise: Contributing via the forking workflow (25 min)
 
 **Technical requirements**:
 - If you create the commits locally: [Being able to authenticate to GitHub](https://coderefinery.github.io/installation/ssh/)
@@ -70,12 +78,14 @@ accept modifications without having to grant write access to others.
 - Learn how to approach other people's repositories with ideas, changes, and requests.
 
 **Exercise tasks**:
-1. Open an issue in the upstream exercise repository where you describe the
-   change you want to make. Take note of the issue number.
+1. Open an issue in the upstream exercise repository (verify that its URL does
+   **not** contain `template`) where you describe the change you want to make.
+   Take note of the issue number.
 1. Create a new branch in your fork of the repository.
 1. Make a change to the recipe book on the new branch and in the commit cross-reference the issue you opened.
    See the walk-through below for how to do this.
-1. Open a pull request towards the upstream repository.
+1. Open a pull request towards the upstream exercise repository (confirm that
+   the base repository URL does **not** contain `template`).
 1. Team leaders will merge the pull requests. For individual participants, the
    instructors and workshop organizers will review and merge the pull requests.
    During the review, pay attention to the automated test step (here for
@@ -148,7 +158,7 @@ exactly what we want to do, from fork towards upstream:
 :::{figure} img/forking-workflow/pull-request-form.png
 :width: 100%
 :class: with-border
-:alt: Screenshot of a pull request from fork towards upstream
+:alt: GitHub Open a pull request comparison bar showing base repository cr-workshop-exercises/exercise (branch main) receiving changes from head repository bast/exercise (branch ice-cream), labeled Able to merge.
 ::::
 
 
@@ -164,14 +174,14 @@ In this example the test failed:
 :::{figure} img/forking-workflow/all-checks-failed.png
 :width: 60%
 :class: with-border
-:alt: Screenshot of a failed test in a pull request
+:alt: GitHub pull request checks box displaying All checks have failed next to Basic recipe checks / check (pull_request), with an arrow pointing to the Details link.
 ::::
 
 Click on the "Details" link to see the details of the failed test:
 :::{figure} img/forking-workflow/check-details.png
 :width: 60%
 :class: with-border
-:alt: Screenshot of details why the test failed
+:alt: GitHub Actions workflow log for the failed check job showing python check_recipes.py exiting with code 1 and the error message File is missing an instructions section.
 ::::
 
 **How can this be useful?**
@@ -184,7 +194,7 @@ Click on the "Details" link to see the details of the failed test:
 - We added a GitHub Actions workflow
   to automatically run on each push or pull request towards the `main` branch.
 
-What tests or steps can you image for your project to run automatically with
+What tests or steps can you imagine for your project to run automatically with
 each pull request?
 
 
@@ -197,15 +207,47 @@ and then "Update branch":
 :::{figure} img/forking-workflow/sync-fork.png
 :width: 80%
 :class: with-border
-:alt: Screenshot on GitHub fork page showing that the fork is behind
+:alt: GitHub fork page stating This branch is 9 commits behind cr-workshop-exercises/exercise:main, with the Sync fork dropdown open and arrows pointing to Sync fork and the Update branch button.
 ::::
 
 After the update my "branch is up to date" with the upstream repository:
 :::{figure} img/forking-workflow/fork-after-update.png
 :width: 80%
 :class: with-border
-:alt: Screenshot on GitHub after fork has been updated
+:alt: GitHub fork banner stating This branch is up to date with cr-workshop-exercises/exercise:main.
 ::::
+
+
+### Connecting this exercise to real-world open-source workflows
+
+The steps you just practiced with the recipe book are the same steps used to
+contribute to open-source research software, scientific libraries, and
+documentation repositories across GitHub, GitLab, and similar platforms:
+
+1. **Check project guidelines and issues first**: Before coding, read the
+   repository's `README`, `CONTRIBUTING.md`, and `CODE_OF_CONDUCT.md` (if
+   present), and search existing issues to avoid duplicating work. Many
+   projects tag approachable starter tasks with labels such as
+   `good first issue` or `documentation`.
+2. **Fork and work on a topic branch**: External contributors rarely have
+   direct write access to an open-source repository. Forking gives you your own
+   writable copy, and creating a dedicated branch for each change keeps
+   unrelated contributions separate.
+3. **Open a pull (or merge) request referencing the issue**: Point your pull
+   request from your fork's branch to the upstream project's default branch,
+   describe *what* changed and *why*, and link the related issue.
+4. **Respond to automated checks and maintainer review**: Just like the recipe
+   check in this exercise, real open-source repositories run continuous
+   integration (CI) tests, linters, and documentation builds automatically on
+   each pull request. Push follow-up commits to the same branch in your fork to
+   address failing checks or review feedback.
+5. **Sync your fork after merging**: Once your pull request is merged, sync
+   your fork's default branch with upstream before branching off for your next
+   contribution.
+
+For more on open-source licenses, attribution, and sharing research software,
+see the CodeRefinery
+[Social coding](https://coderefinery.github.io/social-coding/) lesson.
 
 
 ### How to approach other people’s repositories with ideas, changes, and requests

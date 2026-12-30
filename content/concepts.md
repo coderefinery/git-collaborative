@@ -37,7 +37,7 @@ in a few different situations:
 
 
 :::{figure} img/overview/forkandclone.png
-:alt: Forking and cloning
+:alt: Diagram showing a repository on GitHub with branches main, idea, and experimental and tag V1.0: a Fork arrow creates a remote copy labeled User's Repo on GitHub, and a Clone arrow creates a local copy labeled Laptop with remote-tracking branches origin/main, origin/idea, and origin/experimental.
 :width: 100%
 :class: with-border
 
@@ -90,7 +90,7 @@ The newly created repository will start with a new ("flattened") history, only o
 inherit the history of the template.
 
 :::{figure} img/overview/generate.png
-:alt: Generating from a template
+:alt: Diagram showing a template repository with branches main, idea, and experimental where the main branch is highlighted, and two Generate arrows pointing to two independent repositories that each start with a single initial commit on main.
 :width: 100%
 :class: with-border
 
